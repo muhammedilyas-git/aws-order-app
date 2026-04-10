@@ -1,0 +1,17 @@
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\bin\Debug\net8.0\InvoiceSystem.Infrastructure.deps.json
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\bin\Debug\net8.0\InvoiceSystem.Infrastructure.dll
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\bin\Debug\net8.0\InvoiceSystem.Infrastructure.pdb
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\bin\Debug\net8.0\InvoiceSystem.Application.dll
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\bin\Debug\net8.0\InvoiceSystem.Domain.dll
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\bin\Debug\net8.0\InvoiceSystem.Application.pdb
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\bin\Debug\net8.0\InvoiceSystem.Domain.pdb
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\obj\Debug\net8.0\InvoiceSystem.Infrastructure.csproj.AssemblyReference.cache
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\obj\Debug\net8.0\InvoiceSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\obj\Debug\net8.0\InvoiceSystem.Infrastructure.AssemblyInfoInputs.cache
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\obj\Debug\net8.0\InvoiceSystem.Infrastructure.AssemblyInfo.cs
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\obj\Debug\net8.0\InvoiceSystem.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\obj\Debug\net8.0\InvoiceS.D0BAFF5B.Up2Date
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\obj\Debug\net8.0\InvoiceSystem.Infrastructure.dll
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\obj\Debug\net8.0\refint\InvoiceSystem.Infrastructure.dll
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\obj\Debug\net8.0\InvoiceSystem.Infrastructure.pdb
+D:\Projects\AWS Serverless\src\InvoiceSystem.Infrastructure\obj\Debug\net8.0\ref\InvoiceSystem.Infrastructure.dll

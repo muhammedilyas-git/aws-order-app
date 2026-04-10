@@ -1,0 +1,11 @@
+D:\Projects\AWS Serverless\src\InvoiceSystem.Domain\bin\Debug\net9.0\InvoiceSystem.Domain.deps.json
+D:\Projects\AWS Serverless\src\InvoiceSystem.Domain\bin\Debug\net9.0\InvoiceSystem.Domain.dll
+D:\Projects\AWS Serverless\src\InvoiceSystem.Domain\bin\Debug\net9.0\InvoiceSystem.Domain.pdb
+D:\Projects\AWS Serverless\src\InvoiceSystem.Domain\obj\Debug\net9.0\InvoiceSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\AWS Serverless\src\InvoiceSystem.Domain\obj\Debug\net9.0\InvoiceSystem.Domain.AssemblyInfoInputs.cache
+D:\Projects\AWS Serverless\src\InvoiceSystem.Domain\obj\Debug\net9.0\InvoiceSystem.Domain.AssemblyInfo.cs
+D:\Projects\AWS Serverless\src\InvoiceSystem.Domain\obj\Debug\net9.0\InvoiceSystem.Domain.csproj.CoreCompileInputs.cache
+D:\Projects\AWS Serverless\src\InvoiceSystem.Domain\obj\Debug\net9.0\InvoiceSystem.Domain.dll
+D:\Projects\AWS Serverless\src\InvoiceSystem.Domain\obj\Debug\net9.0\refint\InvoiceSystem.Domain.dll
+D:\Projects\AWS Serverless\src\InvoiceSystem.Domain\obj\Debug\net9.0\InvoiceSystem.Domain.pdb
+D:\Projects\AWS Serverless\src\InvoiceSystem.Domain\obj\Debug\net9.0\ref\InvoiceSystem.Domain.dll

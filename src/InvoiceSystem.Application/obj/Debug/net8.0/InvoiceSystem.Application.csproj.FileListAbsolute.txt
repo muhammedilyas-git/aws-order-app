@@ -1,0 +1,15 @@
+D:\Projects\AWS Serverless\src\InvoiceSystem.Application\bin\Debug\net8.0\InvoiceSystem.Application.deps.json
+D:\Projects\AWS Serverless\src\InvoiceSystem.Application\bin\Debug\net8.0\InvoiceSystem.Application.dll
+D:\Projects\AWS Serverless\src\InvoiceSystem.Application\bin\Debug\net8.0\InvoiceSystem.Application.pdb
+D:\Projects\AWS Serverless\src\InvoiceSystem.Application\bin\Debug\net8.0\InvoiceSystem.Domain.dll
+D:\Projects\AWS Serverless\src\InvoiceSystem.Application\bin\Debug\net8.0\InvoiceSystem.Domain.pdb
+D:\Projects\AWS Serverless\src\InvoiceSystem.Application\obj\Debug\net8.0\InvoiceSystem.Application.csproj.AssemblyReference.cache
+D:\Projects\AWS Serverless\src\InvoiceSystem.Application\obj\Debug\net8.0\InvoiceSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\AWS Serverless\src\InvoiceSystem.Application\obj\Debug\net8.0\InvoiceSystem.Application.AssemblyInfoInputs.cache
+D:\Projects\AWS Serverless\src\InvoiceSystem.Application\obj\Debug\net8.0\InvoiceSystem.Application.AssemblyInfo.cs
+D:\Projects\AWS Serverless\src\InvoiceSystem.Application\obj\Debug\net8.0\InvoiceSystem.Application.csproj.CoreCompileInputs.cache
+D:\Projects\AWS Serverless\src\InvoiceSystem.Application\obj\Debug\net8.0\InvoiceS.BBB4F391.Up2Date
+D:\Projects\AWS Serverless\src\InvoiceSystem.Application\obj\Debug\net8.0\InvoiceSystem.Application.dll
+D:\Projects\AWS Serverless\src\InvoiceSystem.Application\obj\Debug\net8.0\refint\InvoiceSystem.Application.dll
+D:\Projects\AWS Serverless\src\InvoiceSystem.Application\obj\Debug\net8.0\InvoiceSystem.Application.pdb
+D:\Projects\AWS Serverless\src\InvoiceSystem.Application\obj\Debug\net8.0\ref\InvoiceSystem.Application.dll
