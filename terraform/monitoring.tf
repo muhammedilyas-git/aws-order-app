@@ -46,8 +46,8 @@ resource "aws_cloudtrail" "trail" {
   name                          = "serverless-audit-trail"
   s3_bucket_name                = aws_s3_bucket.cloudtrail_bucket.id
   s3_key_prefix                 = "prefix"
-  include_global_service_events = true
-  is_multi_region_trail         = true
-  enable_log_file_validation    = true
+  include_global_service_events = false
+  is_multi_region_trail         = false
+  enable_log_file_validation    = false
   depends_on                    = [aws_s3_bucket_policy.cloudtrail]
 }
